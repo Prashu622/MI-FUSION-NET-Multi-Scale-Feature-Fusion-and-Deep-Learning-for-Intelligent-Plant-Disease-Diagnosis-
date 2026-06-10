@@ -1,0 +1,2 @@
+# MI-FUSION-NET-Multi-Scale-Feature-Fusion-and-Deep-Learning-for-Intelligent-Plant-Disease-Diagnosis-
+Leaf diseases of plants are significant factors in crop productivity. to automate disease diagnosis,To address this challenge, a novel hybrid deep learning framework, called MI-FusionNet, is proposed in this study which fuses the MobileNetV2 and the InceptionV3 models together at the feature level to high disease classification accuracy. 
